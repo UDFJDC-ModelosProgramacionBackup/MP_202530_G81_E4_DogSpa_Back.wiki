@@ -1,6 +1,6 @@
-# Tabla de Responsabilidades
-
 [Wiki Equipo 4 (Inicio)](Home) | [Modelo conceptual grupal](Modelo-conceptual-grupal) | [Modelos conceptuales individuales](Modelos-conceptuales-individuales)
+
+# Tabla de Responsabilidades
 
 En la siguiente tabla se muestras las 3 entidades y el encargado de su debida implementación 
 
