@@ -6,7 +6,7 @@ En la siguiente tabla se muestras las 3 entidades y el encargado de su debida im
 
 | Entidad                         | Responsable de la implementación |
 |----------------------------------|----------------------------------|
-| Persona, Entidad 2, Entidad 3 | Leonardo Alejandro Guio Moreno   |
+| Person, Administrator, User | Leonardo Alejandro Guio Moreno   |
 | Entity1 , Entidad 5, Entidad 6 | Andrés Felipe Correa Méndez      |
 | Entidad 7, Entidad 8, Entidad 9 | Brayan Steven Sánchez Casilima   |
-| ShoppingCart | Alexander Morales Ujueta       |
+| ShoppingCart, Multimedia| Alexander Morales Ujueta       |
