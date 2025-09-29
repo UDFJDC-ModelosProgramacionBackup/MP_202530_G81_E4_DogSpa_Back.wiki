@@ -1,4 +1,4 @@
-[Inicio](Home) | [Modelo conceptual grupal](Modelo-conceptual-grupal) | [Modelos individuales](Modelos-conceptuales-individuales) | [Distribución de Entidades](Distribución-de-Entidades)
+[Inicio](Home) | [Modelo conceptual grupal](Modelo-conceptual-grupal) | [Modelos individuales](Modelos-conceptuales-individuales) | [Distribución de Entidades](Distribución-de-Entidades) | [Reglas de Negocio](Reglas-de-Negocio)
 
 # UMLs Hechos Invididualmente
 
