@@ -6,7 +6,7 @@ En la siguiente tabla se muestras las 3 entidades y el encargado de su debida im
 
 | Entidad                         | Responsable de la implementación |
 |----------------------------------|----------------------------------|
-| Person, Administrator, User | Leonardo Alejandro Guio Moreno   |
+| Person, Admin, User | Leonardo Alejandro Guio Moreno   |
 | Notification , Product, Service | Andrés Felipe Correa Méndez      |
 | Branch, Reservation, Review | Brayan Steven Sánchez Casilima   |
 | ShoppingCart, Multimedia, Payment| Alexander Morales Ujueta       |
