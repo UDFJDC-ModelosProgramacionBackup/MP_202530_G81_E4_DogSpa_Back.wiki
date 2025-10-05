@@ -7,7 +7,6 @@ En la siguiente tabla se describen las reglas de negocio
 | Entidad/Asociación                         | Método | Regla | Responsable |
 |----------------------------------|----------------------------------|---|---|
 | Person, Administrator, User | Leonardo Alejandro Guio Moreno   | | |
-| Notification , Product, Service | Andrés Felipe Correa Méndez      | | |
 |Notification | Create | Enviar alerta interna si falla la reserva de stock o el cobro | Andres Felipe Correa|
 |Service | Create | price ≥ 0 | Andres Felipe Correa|
 |Service | Update | No se puede desactivar un servicio con citas/órdenes programadas | Andres Felipe Correa|
