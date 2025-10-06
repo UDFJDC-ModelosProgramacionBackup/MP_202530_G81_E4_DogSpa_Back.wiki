@@ -6,7 +6,15 @@ En la siguiente tabla se describen las reglas de negocio
 
 | Entidad/Asociación                         | Método | Regla | Responsable |
 |----------------------------------|----------------------------------|---|---|
-| Person, Administrator, User | Leonardo Alejandro Guio Moreno   | | |
+| Person | Create | No se puede registrar una persona sin nombre, apellido, correo electrónico y contraseña | Leonardo Alejandro Guio Moreno |
+| Person | Create | El correo electrónico debe tener un formato válido y no puede repetirse en otra persona registrada | Leonardo Alejandro Guio Moreno |
+| Person | Uptade | No se puede modificar el correo electrónico si está asociado a un usuario activo | Leonardo Alejandro Guio Moreno |
+| Person | Delete | No se puede eliminar una persona si está vinculada a un usuario o un administrador activo | Leonardo Alejandro Guio Moreno |
+| User | Create | No se puede crear un usuario si no existe previamente una persona con datos válidos | Leonardo Alejandro Guio Moreno |
+| User | Uptade | Un usuario no puede cambiar su correo electrónico a uno ya registrado | Leonardo Alejandro Guio Moreno |
+| User | Delete | No se puede eliminar un usuario que tenga reservas o pedidos activos | Leonardo Alejandro Guio Moreno |
+| Admin | Create | Solo un administrador existente puede crear otro administrador a partir de una persona registrada | Leonardo Alejandro Guio Moreno |
+| Admin | Delete | No se puede eliminar un administrador si es el único activo en el sistema | Leonardo Alejandro Guio Moreno |
 |Notification | Create | Enviar alerta interna si falla la reserva de stock o el cobro | Andres Felipe Correa|
 |Service | Create | price ≥ 0 | Andres Felipe Correa|
 |Service | Update | No se puede desactivar un servicio con citas/órdenes programadas | Andres Felipe Correa|
